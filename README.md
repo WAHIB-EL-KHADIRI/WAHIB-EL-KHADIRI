@@ -60,9 +60,6 @@
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[AgentOS](https://github.com/WAHIB-EL-KHADIRI/AgentOS)** | Runtime for AI agents: journals every LLM exchange and tool result, so a run can be replayed offline. Alpha. | Rust |
-| **[Breath Coach](https://github.com/WAHIB-EL-KHADIRI/breath-coach-presage)** | Desktop breathing coach that reads breathing rate from the webcam with Presage SmartSpectra. Camera only after consent; a number is shown only when the reading is fresh and confident. | Electron · React · TypeScript |
-| **[autofix-safety](https://github.com/WAHIB-EL-KHADIRI/autofix-safety)** | Checks that a linter's `--fix` doesn't break your code. Found data-loss bugs in sqlfluff, found nothing in ruff, and reports both. | Python |
 | **[TaskFlow Pro](https://github.com/WAHIB-EL-KHADIRI/taskflow-pro)** | Task and project management system on a custom MVC. | PHP 8.1 |
 
 ## 🏆 Merged into projects developers rely on
