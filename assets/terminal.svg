@@ -104,16 +104,16 @@
   <text class="out out2 line muted" x="26" y="168">business software in French and Arabic, and the pipelines that hold publishing keys</text>
 
   <g clip-path="url(#w3)">
-    <text x="26" y="208"><tspan class="prompt">$</tspan><tspan class="input" dx="9">agentos run --agent my_agent.toml</tspan></text>
+    <text x="26" y="208"><tspan class="prompt">$</tspan><tspan class="input" dx="9">npm audit --audit-level=high</tspan></text>
   </g>
 
   <rect class="track" x="26" y="224" width="260" height="12" rx="6"/>
   <g clip-path="url(#wb)">
     <rect class="fillbar" x="26" y="224" width="260" height="12" rx="6"/>
   </g>
-  <text class="out done line muted" x="300" y="234">supervisor up · 3 agents</text>
+  <text class="out done line muted" x="300" y="234">0 vulnerabilities</text>
 
-  <text class="out out3 line accent" x="26" y="266">▸ supervised · journaled · deterministically replayable</text>
+  <text class="out out3 line accent" x="26" y="266">▸ pinned actions · least-privilege tokens · audited releases</text>
 
   <text x="26" y="300"><tspan class="prompt">$</tspan><tspan class="input caret" dx="9">▌</tspan></text>
 </svg>
