@@ -3,7 +3,7 @@
   between KEY and /KEY comment markers; everything else is yours.
 -->
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Wahib El Khadiri, Junior Full-Stack Developer from Kenitra, Morocco. Open to work. Pull requests merged into Prefect, SQLFluff, the MCP Rust SDK, RustSec and sktime.">
+  <img src="assets/hero.svg" width="100%" alt="Wahib El Khadiri, Junior Full-Stack Developer from Morocco. Open to work. Pull requests merged into Prefect, SQLFluff, the MCP Rust SDK, RustSec and sktime.">
 </p>
 
 <p align="center">
