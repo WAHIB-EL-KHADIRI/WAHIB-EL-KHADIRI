@@ -24,9 +24,9 @@
 <div align="center">
 <table>
   <tr>
-    <td align="center" valign="top" width="170"><h3><!--UPSTREAM_MERGED-->16<!--/UPSTREAM_MERGED--></h3><sub>pull requests merged<br>by other maintainers</sub></td>
-    <td align="center" valign="top" width="170"><h3><!--CONTRIBUTED-->27<!--/CONTRIBUTED--></h3><sub>repositories contributed to<br>that I don't own</sub></td>
-    <td align="center" valign="top" width="170"><h3><!--COMMITS-->210<!--/COMMITS--></h3><sub>public commits</sub></td>
+    <td align="center" valign="top" width="170"><h3><!--UPSTREAM_MERGED-->17<!--/UPSTREAM_MERGED--></h3><sub>pull requests merged<br>by other maintainers</sub></td>
+    <td align="center" valign="top" width="170"><h3><!--CONTRIBUTED-->28<!--/CONTRIBUTED--></h3><sub>repositories contributed to<br>that I don't own</sub></td>
+    <td align="center" valign="top" width="170"><h3><!--COMMITS-->211<!--/COMMITS--></h3><sub>public commits</sub></td>
     <td align="center" valign="top" width="170"><h3><!--REPOS-->4<!--/REPOS--></h3><sub>public projects</sub></td>
   </tr>
 </table>
@@ -125,9 +125,9 @@
 </p>
 
 <p align="center">
-  <sub><b><!--UPSTREAM_PRS-->39<!--/UPSTREAM_PRS--></b> pull requests into repositories I don't own:
-  <b><!--UPSTREAM_MERGED-->16<!--/UPSTREAM_MERGED--></b> merged · <b><!--UPSTREAM_OPEN-->9<!--/UPSTREAM_OPEN--></b> open · <b><!--UPSTREAM_CLOSED-->14<!--/UPSTREAM_CLOSED--></b> closed<br>
-  <b><!--COMMITS-->210<!--/COMMITS--></b> commits · <b><!--ISSUES-->9<!--/ISSUES--></b> issues · <b><!--STARS-->4<!--/STARS--></b> stars across <b><!--REPOS-->4<!--/REPOS--></b> projects<br>
-  Public contributions, counted <!--UPDATED-->2026-12-27<!--/UPDATED--> by
+  <sub><b><!--UPSTREAM_PRS-->40<!--/UPSTREAM_PRS--></b> pull requests into repositories I don't own:
+  <b><!--UPSTREAM_MERGED-->17<!--/UPSTREAM_MERGED--></b> merged · <b><!--UPSTREAM_OPEN-->9<!--/UPSTREAM_OPEN--></b> open · <b><!--UPSTREAM_CLOSED-->14<!--/UPSTREAM_CLOSED--></b> closed<br>
+  <b><!--COMMITS-->211<!--/COMMITS--></b> commits · <b><!--ISSUES-->9<!--/ISSUES--></b> issues · <b><!--STARS-->4<!--/STARS--></b> stars across <b><!--REPOS-->4<!--/REPOS--></b> projects<br>
+  Public contributions, counted <!--UPDATED-->2026-12-28<!--/UPDATED--> by
   <a href="https://github.com/WAHIB-EL-KHADIRI/WAHIB-EL-KHADIRI/actions/workflows/readme.yml">a daily Action</a></sub>
 </p>
