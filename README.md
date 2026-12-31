@@ -118,9 +118,9 @@
 </p>
 
 <p align="center">
-  <sub><b><!--UPSTREAM_PRS-->40<!--/UPSTREAM_PRS--></b> pull requests into repositories I don't own:
-  <b><!--UPSTREAM_MERGED-->17<!--/UPSTREAM_MERGED--></b> merged · <b><!--UPSTREAM_OPEN-->9<!--/UPSTREAM_OPEN--></b> open · <b><!--UPSTREAM_CLOSED-->14<!--/UPSTREAM_CLOSED--></b> closed<br>
-  <b><!--COMMITS-->211<!--/COMMITS--></b> commits · <b><!--ISSUES-->9<!--/ISSUES--></b> issues · <b><!--STARS-->4<!--/STARS--></b> stars across <b><!--REPOS-->4<!--/REPOS--></b> projects<br>
+  <sub><b><!--UPSTREAM_PRS-->41<!--/UPSTREAM_PRS--></b> pull requests into repositories I don't own:
+  <b><!--UPSTREAM_MERGED-->17<!--/UPSTREAM_MERGED--></b> merged · <b><!--UPSTREAM_OPEN-->10<!--/UPSTREAM_OPEN--></b> open · <b><!--UPSTREAM_CLOSED-->14<!--/UPSTREAM_CLOSED--></b> closed<br>
+  <b><!--COMMITS-->215<!--/COMMITS--></b> commits · <b><!--ISSUES-->9<!--/ISSUES--></b> issues · <b><!--STARS-->4<!--/STARS--></b> stars across <b><!--REPOS-->4<!--/REPOS--></b> projects<br>
   Public contributions, counted <!--UPDATED-->2026-12-31<!--/UPDATED--> by
   <a href="https://github.com/WAHIB-EL-KHADIRI/WAHIB-EL-KHADIRI/actions/workflows/readme.yml">a daily Action</a></sub>
 </p>
