@@ -32,6 +32,7 @@ import urllib.request
 API = "https://api.github.com/graphql"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
+STATS_SVG = ROOT / "assets" / "stats.svg"
 
 DEFAULT_LOGIN = "WAHIB-EL-KHADIRI"
 
@@ -304,6 +305,8 @@ def main() -> int:
         return 1
 
     README.write_text(rendered, encoding="utf-8", newline="\n")
+    panel, _ = fill_markers(STATS_SVG.read_text(encoding="utf-8"), values)
+    STATS_SVG.write_text(panel, encoding="utf-8", newline="\n")
     print(f"updated {filled} markers in {README.name} for {login}")
     for key, value in values.items():
         print(f"  {key:<12} {value}")
