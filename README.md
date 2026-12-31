@@ -21,16 +21,9 @@
   <a href="https://github.com/sqlfluff/sqlfluff/pull/8375">SQLFluff</a>, and
   <a href="https://dev.to/wahib_el_khadiri_0/i-read-25-release-pipelines-looking-for-one-bug-four-had-it-3n9e">a write-up of the 25 pipelines I read</a>.</p><p align="center">🌱 Currently exploring Vue.js, shadcn/ui and Laravel framework internals.</p>
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center" valign="top" width="170"><h3><!--UPSTREAM_MERGED-->17<!--/UPSTREAM_MERGED--></h3><sub>pull requests merged<br>by other maintainers</sub></td>
-    <td align="center" valign="top" width="170"><h3><!--CONTRIBUTED-->28<!--/CONTRIBUTED--></h3><sub>repositories contributed to<br>that I don't own</sub></td>
-    <td align="center" valign="top" width="170"><h3><!--COMMITS-->211<!--/COMMITS--></h3><sub>public commits</sub></td>
-    <td align="center" valign="top" width="170"><h3><!--REPOS-->4<!--/REPOS--></h3><sub>public projects</sub></td>
-  </tr>
-</table>
-</div>
+<p align="center">
+  <img src="assets/stats.svg" width="100%" alt="Open-source activity: merged pull requests, repositories contributed to, public commits and public projects. The numbers are also written at the bottom of the page.">
+</p>
 
 ## 🚀 What I've built
 
